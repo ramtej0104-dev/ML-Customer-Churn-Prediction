@@ -38,5 +38,5 @@ It matches the brief: 2,666 rows, 20 columns, 388 churners.
 - PR-AUC: 0.799
 
 ## Acknowledgements
-Libraries: pandas, NumPy, matplotlib, scikit-learn.
-AI assistance: Claude helped write the code and explain the results.
+- Libraries: pandas, NumPy, matplotlib, scikit-learn.
+- AI assistance: Claude helped with code
